@@ -2,7 +2,7 @@
 
 ########## GENERAL SETTINGS ######################################################################################################
 name: Tydom2MQTT - TYXIA local
-version: 3.5.3-tyxia.1
+version: 3.5.3-tyxia.2
 slug: tydom2mqtt_tyxia
 description: Tydom bridge with non-retained transmitter action events
 arch:
@@ -21,6 +21,7 @@ options:
   TYDOM_MAC: 001A25XXXXXX
   TYDOM_IP: 192.168.1.XXX
   TYDOM_PASSWORD: TYDOM_PASSWORD
+  TYDOM_USE_CACHED_PASSWORD: false
   TYDOM_ALARM_HOME_ZONE: 1
   TYDOM_ALARM_NIGHT_ZONE: 2
   TYDOM_POLLING_INTERVAL: 300
@@ -39,6 +40,7 @@ schema:
   TYDOM_MAC: match(^001A25.*$)
   TYDOM_IP: str?
   TYDOM_PASSWORD: password
+  TYDOM_USE_CACHED_PASSWORD: bool?
   TYDOM_ALARM_PIN: str?
   TYDOM_ALARM_HOME_ZONE: int?
   TYDOM_ALARM_NIGHT_ZONE: int?
