@@ -148,7 +148,7 @@ indépendants.
 - Validation sur une installation réelle : Home Assistant OS x86-64,
   Tydom2MQTT 3.5.3, MQTT local, deux interrupteurs, dont un TYXIA 2600.
   Les appuis courts et le va-et-vient ont été confirmés par l'utilisateur.
-  Les sept têtes thermostatiques ont de nouveau transmis leurs états après
+  Des têtes thermostatiques ont de nouveau transmis leurs états après
   la bascule de module. L'appui long est couvert par le test simulé ;
   sa validation physique n'est pas documentée séparément.
 - Les autres matériels et architectures ne sont pas tous validés. Ce correctif
