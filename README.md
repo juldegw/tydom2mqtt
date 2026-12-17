@@ -7,6 +7,11 @@
 
 > **Deltadore Tydom to MQTT Bridge**
 
+
+## TYXIA transmitter support — community fork
+
+This fork includes an experimental Home Assistant add-on based on Tydom2MQTT 3.5.3, forwarding transient radio button actions to MQTT. See the [French / English documentation, installation and rollback guide](https://github.com/juldegw/tydom2mqtt/blob/fix/tyxia-3.5.3/tydom2mqtt_tyxia/DOCS.md). The patched code is isolated on `fix/tyxia-3.5.3`; the default branch retains the upstream application.
+
 ## Ready to go?
 ### Check out the [documentation](https://tydom2mqtt.github.io/tydom2mqtt/) to get started!
 
